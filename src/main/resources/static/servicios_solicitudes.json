@@ -1,0 +1,1432 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2025-11-09T15:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v8.4.5",
+  "resources": [
+    {
+      "_id": "wrk_123abc",
+      "parentId": null,
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "API Solicitudes Laboratorio",
+      "description": "Colección de endpoints para la gestión de solicitudes de laboratorio",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "fld_pacientes",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Pacientes",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1000000000000,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_pacientes",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los pacientes",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/pacientes",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_obtener_paciente",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener paciente por ID",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/pacientes/1",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_paciente",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear paciente",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/pacientes",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Juan Pérez\",\n  \"documento\": \"1234567890\",\n  \"telefono\": \"3001234567\",\n  \"email\": \"juan.perez@email.com\",\n  \"fechaNacimiento\": \"1990-01-15\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_paciente",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar paciente",
+      "description": "Actualiza los datos de un paciente (reemplazar :id)",
+      "method": "PUT",
+      "url": "http://localhost:8080/pacientes/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Juan Pérez Actualizado\",\n  \"documento\": \"1234567890\",\n  \"telefono\": \"3007654321\",\n  \"email\": \"juan.actualizado@email.com\",\n  \"fechaNacimiento\": \"1990-01-15\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_paciente",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar paciente",
+      "description": "Elimina un paciente por ID (reemplazar :id)",
+      "method": "DELETE",
+      "url": "http://localhost:8080/pacientes/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_paciente_solicitudes",
+      "parentId": "fld_pacientes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Solicitudes por paciente",
+      "description": "Obtiene solicitudes de un paciente (reemplazar :id)",
+      "method": "GET",
+      "url": "http://localhost:8080/pacientes/:id/solicitudes",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_solicitudes",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Solicitudes",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999994,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_solicitudes",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todas las solicitudes",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/solicitudes",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_solicitud",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear solicitud",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/solicitudes",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"paciente_id\": 1,\n  \"estado_id\": 1,\n  \"url_foto_orden\": \"http://ejemplo.com/orden.jpg\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_solicitud_by_id",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener solicitud por ID",
+      "description": "Obtiene una solicitud por ID (reemplazar :id)",
+      "method": "GET",
+      "url": "http://localhost:8080/solicitudes/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_solicitud",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar solicitud",
+      "description": "Actualiza una solicitud (reemplazar :id)",
+      "method": "PUT",
+      "url": "http://localhost:8080/solicitudes/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"paciente_id\": 1,\n  \"estado_id\": 2,\n  \"url_foto_orden\": \"http://ejemplo.com/orden_actualizada.jpg\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_solicitud",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar solicitud",
+      "description": "Elimina una solicitud por ID (reemplazar :id)",
+      "method": "DELETE",
+      "url": "http://localhost:8080/solicitudes/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_resultados_por_solicitud",
+      "parentId": "fld_solicitudes",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Resultados por solicitud",
+      "description": "Obtiene resultados de una solicitud (reemplazar :id)",
+      "method": "GET",
+      "url": "http://localhost:8080/solicitudes/:id/resultados",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_estados",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Estados de Solicitud",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999994,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_estados",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los estados",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/estados-solicitud",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_estado",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear estado",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/estados-solicitud",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"descripcion\": \"En Proceso\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_estado_by_id",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener estado por ID",
+      "description": "Obtiene un estado por ID (reemplazar :id)",
+      "method": "GET",
+      "url": "http://localhost:8080/estados-solicitud/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_estados_solicitudes",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Solicitudes por estado",
+      "description": "Obtiene solicitudes por estado (reemplazar :id)",
+      "method": "GET",
+      "url": "http://localhost:8080/estados-solicitud/:id/solicitudes",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_estado",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar estado",
+      "description": "Actualiza un estado por ID (reemplazar :id)",
+      "method": "PUT",
+      "url": "http://localhost:8080/estados-solicitud/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"descripcion\": \"Completado\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_estado",
+      "parentId": "fld_estados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar estado",
+      "description": "Elimina un estado por ID (reemplazar :id)",
+      "method": "DELETE",
+      "url": "http://localhost:8080/estados-solicitud/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_tipos_laboratorio",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Tipos de Laboratorio",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999994,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_tipos_laboratorio",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los tipos de laboratorio",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-laboratorio",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_listar_tipos_lab_activos",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar tipos laboratorio activos",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-laboratorio/activos",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_tipo_laboratorio",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear tipo de laboratorio",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/tipos-laboratorio",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Laboratorio Clínico\",\n  \"descripcion\": \"Análisis clínicos generales\",\n  \"activo\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_tipo_lab",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener tipo laboratorio por ID",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-laboratorio/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_tipo_lab",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar tipo laboratorio",
+      "description": "",
+      "method": "PUT",
+      "url": "http://localhost:8080/tipos-laboratorio/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Lab Actualizado\",\n  \"descripcion\": \"Descripcion actualizada\",\n  \"activo\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_tipo_lab_estado",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Cambiar estado tipo laboratorio",
+      "description": "Cambia estado (activo/inactivo) mediante query param: ?estado=true",
+      "method": "PUT",
+      "url": "http://localhost:8080/tipos-laboratorio/:id/estado?estado=true",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_tipo_lab",
+      "parentId": "fld_tipos_laboratorio",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar tipo laboratorio",
+      "description": "",
+      "method": "DELETE",
+      "url": "http://localhost:8080/tipos-laboratorio/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999994,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_tipos_examen",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Tipos de Examen",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999993,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_tipos_examen",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los tipos de examen",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-examen",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_listar_tipos_examen_activos",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar tipos examen activos",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-examen/activos",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_listar_tipos_examen_por_lab",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar tipos examen por laboratorio",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-examen/laboratorio/:laboratorioId",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_listar_tipos_examen_activos_por_lab",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar tipos examen activos por laboratorio",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-examen/laboratorio/:laboratorioId/activos",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_tipo_examen",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear tipo de examen",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/tipos-examen",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Hemograma\",\n  \"descripcion\": \"Análisis completo de sangre\",\n  \"precio\": 50000,\n  \"activo\": true,\n  \"tipoLaboratorioId\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_tipo_examen",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener tipo examen por ID",
+      "method": "GET",
+      "url": "http://localhost:8080/tipos-examen/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_tipo_examen",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar tipo examen",
+      "method": "PUT",
+      "url": "http://localhost:8080/tipos-examen/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Hemograma Modificado\",\n  \"descripcion\": \"Desc modificada\",\n  \"precio\": 60000,\n  \"activo\": true,\n  \"tipoLaboratorioId\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999994,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_tipo_examen_estado",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Cambiar estado tipo examen",
+      "method": "PUT",
+      "url": "http://localhost:8080/tipos-examen/:id/estado?estado=true",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999993,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_tipo_examen",
+      "parentId": "fld_tipos_examen",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar tipo examen",
+      "method": "DELETE",
+      "url": "http://localhost:8080/tipos-examen/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999992,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_examenes_solicitud",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Exámenes de Solicitud",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999991,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_examenes_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los exámenes de solicitud",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/examenes-solicitud",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_listar_examenes_por_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar exámenes por solicitud",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/examenes-solicitud/solicitud/:solicitudId",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_examen_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear examen de solicitud",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/examenes-solicitud",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"solicitudId\": 1,\n  \"tipoExamenId\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_examenes_solicitud_by_tipo",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar exámenes por tipo de examen",
+      "method": "GET",
+      "url": "http://localhost:8080/examenes-solicitud/tipo-examen/:tipoExamenId",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_examenes_solicitud_by_id",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener examen de solicitud por ID",
+      "method": "GET",
+      "url": "http://localhost:8080/examenes-solicitud/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_examen_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar examen de solicitud",
+      "method": "PUT",
+      "url": "http://localhost:8080/examenes-solicitud/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"solicitudId\": 1,\n  \"tipoExamenId\": 2\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_examen_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar examen de solicitud",
+      "method": "DELETE",
+      "url": "http://localhost:8080/examenes-solicitud/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999994,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_examenes_por_solicitud",
+      "parentId": "fld_examenes_solicitud",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar exámenes por solicitud",
+      "method": "DELETE",
+      "url": "http://localhost:8080/examenes-solicitud/solicitud/:solicitudId",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999993,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_resultados",
+      "parentId": "wrk_123abc",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Resultados",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -999999999992,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_listar_resultados",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar todos los resultados",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8080/resultados",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1000000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_crear_resultado",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Crear resultado",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8080/resultados",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"url_pdf_resultado\": \"http://ejemplo.com/resultado.pdf\",\n  \"solicitudId\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_resultado",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Obtener resultado por ID",
+      "method": "GET",
+      "url": "http://localhost:8080/resultados/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_resultados_por_solicitud_id",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Listar resultados por solicitud",
+      "method": "GET",
+      "url": "http://localhost:8080/resultados/solicitud/:solicitudId",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_resultado",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Actualizar resultado",
+      "method": "PUT",
+      "url": "http://localhost:8080/resultados/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"url_pdf_resultado\": \"http://ejemplo.com/resultado_actualizado.pdf\",\n  \"solicitudId\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -999999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_resultado",
+      "parentId": "fld_resultados",
+      "modified": 1699545600000,
+      "created": 1699545600000,
+      "name": "Eliminar resultado",
+      "method": "DELETE",
+      "url": "http://localhost:8080/resultados/:id",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -999999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    }
+  ]
+}
