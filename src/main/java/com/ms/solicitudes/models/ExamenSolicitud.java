@@ -1,5 +1,6 @@
 package com.ms.solicitudes.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 
 @Entity
@@ -9,9 +10,11 @@ public class ExamenSolicitud extends AuditableEntity{
     private Long id;
     @ManyToOne
     @JoinColumn(name = "solicitud_id")
+    @JsonBackReference
     private Solicitud solicitud;
     @ManyToOne
     @JoinColumn(name = "tipo_examen_id")
+    @JsonBackReference
     private TipoExamen tipoExamen;
 
     public Long getId() {

@@ -1,5 +1,6 @@
 package com.ms.solicitudes.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 
 import java.util.ArrayList;
@@ -12,6 +13,7 @@ public class EstadoSolicitud extends AuditableEntity{
     private Long id;
     private String descripcion;
     @OneToMany(mappedBy = "estadoSolicitud")
+    @JsonBackReference
     private List<Solicitud> solicitudes = new ArrayList<>();
 
     public Long getId() {

@@ -1,5 +1,6 @@
 package com.ms.solicitudes.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 
 import java.util.Date;
@@ -11,8 +12,9 @@ public class Resultado extends AuditableEntity{
     private Long id;
     @Column(name = "fecha_publicacion")
     private Date fechaPublicacion;
-    @ManyToOne
+    @OneToOne
     @JoinColumn(name = "solicitud_id")
+    @JsonBackReference
     private Solicitud solicitud;
     @Column(name = "url_pdf_resultado")
     private String urlPdfResultado;

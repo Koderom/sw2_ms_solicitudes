@@ -6,7 +6,7 @@ public class SolicitudRequest {
     private String solicitud_id;
     private String paciente_id;
     private Date fecha_creacion;
-    private String esetado_id;
+    private String estado_id;
     private String url_foto_orden;
 
     public SolicitudRequest() {
@@ -36,12 +36,12 @@ public class SolicitudRequest {
         this.fecha_creacion = fecha_creacion;
     }
 
-    public String getEsetado_id() {
-        return esetado_id;
+    public String getEstado_id() {
+        return estado_id;
     }
 
-    public void setEsetado_id(String esetado_id) {
-        this.esetado_id = esetado_id;
+    public void setEstado_id(String estado_id) {
+        this.estado_id = estado_id;
     }
 
     public String getUrl_foto_orden() {

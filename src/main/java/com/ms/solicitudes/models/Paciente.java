@@ -1,5 +1,6 @@
 package com.ms.solicitudes.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 
 import java.util.Date;
@@ -18,6 +19,7 @@ public class Paciente extends AuditableEntity{
     private Date fechaNacimiento;
 
     @OneToMany(mappedBy = "paciente")
+    @JsonBackReference
     private List<Solicitud> solicitudes;
 
     public Paciente() {

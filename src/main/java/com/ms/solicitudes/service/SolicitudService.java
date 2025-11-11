@@ -24,10 +24,9 @@ public class SolicitudService {
         return solicitudRepository.findById(id);
     }
 
-    public List<Resultado> obtenerResultadosPorSolicitudId(Long id) {
+    public Resultado obtenerResultadoPorSolicitudId(Long id) {
         return solicitudRepository.findById(id)
-                .map(Solicitud::getResultados)
-                .orElse(Collections.emptyList());
+                .map(Solicitud::getResultado).orElse(null);
     }
 
     public Solicitud crearNuevaSolicitud(Solicitud solicitud) {

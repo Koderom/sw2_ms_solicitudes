@@ -21,8 +21,8 @@ public class Solicitud extends AuditableEntity {
     @ManyToOne
     @JoinColumn(name = "estado_solicitud_id")
     private EstadoSolicitud estadoSolicitud;
-    @OneToMany(mappedBy = "solicitud")
-    private List<Resultado> resultados;
+    @OneToOne(mappedBy = "solicitud")
+    private Resultado resultado;
     @OneToMany(mappedBy = "solicitud")
     private List<ExamenSolicitud> examenSolicitudList;
 
@@ -61,12 +61,12 @@ public class Solicitud extends AuditableEntity {
         this.estadoSolicitud = estadoSolicitud;
     }
 
-    public List<Resultado> getResultados() {
-        return resultados;
+    public Resultado getResultado() {
+        return resultado;
     }
 
-    public void setResultados(List<Resultado> resultados) {
-        this.resultados = resultados;
+    public void setResultado(Resultado resultado) {
+        this.resultado = resultado;
     }
 
     public String getRecomendacion() {
